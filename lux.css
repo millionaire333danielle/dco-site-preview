@@ -128,3 +128,37 @@ html.film-on .final{color:rgba(251,248,242,.9)}
 .scroll-cue span,.breath-cue span{background:rgba(16,14,10,.42);padding:5px 10px;border-radius:999px}
 .site-header:not(.scrolled) .btn-ghost{background:rgba(16,14,10,.5);color:#FBF8F2;border-color:rgba(228,207,158,.6)}
 .breath-cue{opacity:1;background:rgba(16,14,10,.42);padding:5px 12px;border-radius:999px}
+
+/* Round 6b: contrast pass (WCAG AA) */
+.card .meta{color:#6B5A44}
+.card.featured .meta,.card.featured .card-more{color:var(--champagne)}
+.card .num{color:var(--gold-rich)}
+.qz-n{color:var(--gold-rich)}
+.qz-q{color:#3A3631}
+.qz-total span{color:rgba(251,248,242,.8)}
+.qz-eb{color:var(--gold-lux)}
+.qz-pillars .pl-name{color:rgba(251,248,242,.9)}
+.pl-val{color:var(--gold-lux)}
+.final .contact-form .cf-note,.final .cf-note{color:rgba(251,248,242,.86)}
+footer{color:rgba(251,248,242,.82)}
+.music-credit{color:rgba(251,248,242,.74)}.music-credit a{color:var(--gold-lux)}
+.vip::before{background:linear-gradient(0deg,rgba(14,12,9,.94) 0%,rgba(14,12,9,.78) 46%,rgba(14,12,9,.12) 100%)}
+.vip-n{color:var(--gold-glow);text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.vip h3{text-shadow:0 1px 14px rgba(0,0,0,.55)}
+.hero .eyebrow.gold,.hero .eb-loc{color:var(--gold-glow);text-shadow:0 1px 12px rgba(10,8,5,.8)}
+.faq-list summary{color:var(--ink)}
+.faq-list .ans p,.well-list p,.problem-list li,.diff-copy p{color:#3A3631}
+.difference .diff-copy p{color:rgba(251,248,242,.92)}
+.tri-item figcaption,.measure-head p{color:#3A3631}
+.proof-label{color:#4A4743}
+
+/* Round 6c */
+:root{--gold-rich:#5F4720}
+.card.featured .num,.card.featured .card-body .num{color:var(--gold-lux)}
+.qz-card{background:rgba(24,21,17,.97)}
+.site-header:not(.scrolled){background:linear-gradient(180deg,rgba(16,14,10,.62),rgba(16,14,10,0))}
+.site-header:not(.scrolled) .nav-links a{color:#FBF8F2;text-shadow:0 1px 8px rgba(10,8,5,.6)}
+.hero .eyebrow.gold{background:rgba(16,14,10,.5);padding:7px 14px;border-radius:999px;color:var(--gold-glow)}
+.qz-details .fine,.qz-form .fine{color:rgba(251,248,242,.88)}
+main>section:not(.hero):not(.statement):not(.final):not(.difference):not(.assess) .eyebrow:not(.gold){color:var(--gold-rich)}
+@media (max-width:760px){.hero .eyebrow.gold{background:none;padding:0;border-radius:0}.hero .eb-loc,.hero .eyebrow.gold{text-shadow:0 1px 10px rgba(10,8,5,.9)}}
